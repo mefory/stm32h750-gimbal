@@ -1,0 +1,56 @@
+build
+bin
+mx.scratch
+!.settings
+
+# 编译产物兜底(防止散落在根目录或其他子目录)
+*.elf
+*.hex
+*.map
+*.bin
+*.list
+
+# 构建日志
+build.log
+
+# 本地工具缓存
+__pycache__/
+*.pyc
+.zcode/
+
+# 调试/临时数据文件
+*.tmp
+*_debug.txt
+
+# Trace 调试输出（csv/png/bin 等运行时产物）
+trace_out/
+trace_out_latest/
+
+# 视觉模块运行时数据与构建产物
+视觉2.0/debug/
+视觉2.0/debug2.0/
+视觉2.0/debug3.0/
+视觉2.0/debug_live/
+视觉2.0/dist/
+视觉2.0/数据/
+视觉相关/dist/
+
+# 视觉验证大图（保留 app.png 图标，只排除体积大的验证图）
+视觉2.0/20260717103757.jpeg
+视觉2.0/pc_laser_validation.png
+视觉2.0/pc_data_validation.jpg
+
+# 终端抓屏日志
+视觉相关/=== STM32H7 Gimbal Shell Ready ===.txt
+视觉相关/=== STM32H7 Gimbal Shell Ready ===(1).txt
+
+# 根目录散落的临时脚本副本（正式版本在 视觉相关/ 下）
+/main.py
+/main_cv.py
+/protocol.py
+
+# AI 工具本地配置
+.claude/
+.agents/
+.trae/
+.settings/

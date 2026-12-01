@@ -1,0 +1,8 @@
+id: w123
+name: 电赛2.0
+version: 2.2.3
+author: '666'
+icon: app.png
+desc: '666'
+files:
+  - main.py

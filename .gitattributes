@@ -1,0 +1,62 @@
+# ============================================================================
+# 换行符策略：仓库统一存 LF，工作区检出也为 LF（跨平台一致）
+# 本地 core.autocrlf 不再生效，由本文件强制约束所有协作者。
+# ============================================================================
+
+# 默认：所有文本文件统一 LF
+* text=auto eol=lf
+
+# ----------------------------------------------------------------------------
+# 源代码 / 脚本（明确标记，避免被 IDE 误判）
+# ----------------------------------------------------------------------------
+*.c     text eol=lf
+*.h     text eol=lf
+*.cpp   text eol=lf
+*.hpp   text eol=lf
+*.s     text eol=lf
+*.S     text eol=lf
+*.asm   text eol=lf
+
+*.py    text eol=lf
+*.ino   text eol=lf
+*.sh    text eol=lf
+*.cmake text eol=lf
+
+# ----------------------------------------------------------------------------
+# 配置 / 描述 / 文档
+# ----------------------------------------------------------------------------
+*.ld      text eol=lf
+*.ioc     text eol=lf
+*.json    text eol=lf
+*.yaml    text eol=lf
+*.yml     text eol=lf
+*.xml     text eol=lf
+*.md      text eol=lf
+*.txt     text eol=lf
+*.gitignore  text eol=lf
+*.gitattributes text eol=lf
+*.mxproject  text eol=lf
+
+# ----------------------------------------------------------------------------
+# 二进制文件：禁止任何换行符或内容转换
+# ----------------------------------------------------------------------------
+*.a     binary
+*.lib   binary
+*.o     binary
+*.so    binary
+*.elf   binary
+*.bin   binary
+*.hex   binary
+*.map   binary
+*.list  binary
+*.png   binary
+*.jpg   binary
+*.jpeg  binary
+*.bmp   binary
+*.gif   binary
+*.pdf   binary
+*.zip   binary
+*.gz    binary
+*.tar   binary
+# IAR 配置（含不可转换字节）
+*.icf   binary

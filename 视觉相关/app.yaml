@@ -1,0 +1,9 @@
+id: z123
+name: 电赛e
+version: 1.0.1
+author: '666'
+icon: app.png
+desc: '666'
+files:
+  - main.py
+  - target_circle_detector.py

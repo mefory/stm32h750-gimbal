@@ -1,0 +1,16 @@
+48434 [START] model=/root/models/best.mud link=uart display=True opencv=True
+49597 [LINK] device=/dev/ttyS4 baud=460800 ready=True
+51214 [STATE] COARSE -> LOCK_PENDING: purple candidate 1/3
+51305 [STATE] LOCK_PENDING -> COARSE: purple candidate lost
+51375 [STATE] COARSE -> LOCK_PENDING: purple candidate 1/3
+51460 [STATE] LOCK_PENDING -> FINE: purple laser confirmed
+52117 [STATE] FINE -> COARSE: A4 target lost
+65725 [STATE] COARSE -> LOCK_PENDING: purple candidate 1/3
+65760 [STATE] LOCK_PENDING -> COARSE: purple candidate lost
+65823 [STATE] COARSE -> LOCK_PENDING: purple candidate 1/3
+65925 [STATE] LOCK_PENDING -> FINE: purple laser confirmed
+74243 [STATE] FINE -> HOLD: purple relock pending 1/2
+74426 [STATE] HOLD -> FINE: purple laser recovered
+74625 [STATE] FINE -> HOLD: purple relock pending 1/2
+74650 [STATE] HOLD -> FINE: purple laser recovered
+108089 [STOP] normal exit frame=2736
